@@ -1,0 +1,211 @@
+# -------------------- 通用操作系统文件 --------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+*~
+
+# -------------------- 通用 IDE / 编辑器 --------------------
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsp
+*.vsps
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.log
+
+
+
+# Keil 编译中间文件和输出
+SGA_twe/Project/Objects/
+SGA_twe/Project/Listings/
+
+# Keil 用户界面布局文件（个人配置，不应共享）
+SGA_twe/Project/*.uvguix.*
+SGA_twe/Project/*.uvoptx
+
+# Keil 编译产物扩展名
+*.crf
+*.axf
+*.dep
+*.htm
+*.lnp
+*.sct
+*.lst
+*.map
+*.hex
+*.bak
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.omf
+*.plg
+*.rpt
+*.tra
+*.iex
+*.__i
+
+# J-Link 调试器日志
+JLinkLog.txt
+
+# Event Recorder 配置（个人）
+*.scvd
+
+# Debug 配置（个人）
+SGA_twe/Project/DebugConfig/
+
+# EIDE 模板
+*.ept
+*.eide-template
+.eide/
+
+
+# ---------- C/C++ CMake 构建产物 ----------
+# OpenMVS 所有构建目录
+vis/openMVS/_build/
+vis/openMVS/_build_vcg/
+vis/openMVS/build/
+vis/openMVS/build_make/
+
+# CMake 通用
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+Makefile
+*.cmake.in
+
+# 预编译头
+*.gch
+*.pch
+
+# 编译目标文件
+*.o
+*.obj
+*.slo
+*.lo
+
+# 链接库
+*.a
+*.la
+*.lai
+*.lib
+
+# 动态库
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# 可执行文件
+*.exe
+*.out
+*.app
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+pip-delete-this-directory.txt
+.eggs/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# ---------- vis 运行/测试输出（大文件） ----------
+# 点云文件
+*.ply
+
+# COLMAP 特征数据库
+database.db
+
+# COLMAP 重建输出目录（稀疏+稠密）
+vis/*/sparse/
+vis/*/dense/
+vis/*/images/
+
+# 运行输出目录
+vis/e2e_openmvs_run*/
+vis/test_run*/
+vis/run3/
+vis/benchmark_runs/
+
+# 视频输入文件（大文件）
+vis/*.mp4
+vis/*.avi
+
+# 安装脚本（超大二进制）
+vis/Miniconda*.sh
+
+# OpenMVS 深度图
+*.dmap
+
+# OpenMVS 场景文件
+*.mvs
+
+# COLMAP 二进制模型文件
+cameras.bin
+images.bin
+points3D.bin
+frames.bin
+rigs.bin
+
+# ============================================================
+# 上位机 — C# / .NET Framework WinForms
+# ============================================================
+
+# 构建输出
+上位机/obj/
+
+# NuGet 包
+packages/
+*.nupkg
+**/[Pp]ackages/**
+
+# .NET 中间文件
+*.resources
+*.cache
+*.FileListAbsolute.txt
+*.CopyComplete
+*.AssemblyReference.cache
+*.CoreCompileInputs.cache
+*.GenerateResource.cache
+*.SuggestedBindingRedirects.cache
+*.DesignTimeResolveAssemblyReferences.cache
+*.DesignTimeResolveAssemblyReferencesInput.cache
+*.AssemblyAttributes.cs
+TempPE/

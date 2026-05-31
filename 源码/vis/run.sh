@@ -1,0 +1,1 @@
+python reconstruct_pointcloud.py --input 1_single.mp4 --workspace ./run3 --quality dense --fps 1 --matcher sequential
